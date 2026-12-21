@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>英語小勇士</title>
+<title>小樹屋</title>
 <meta name="claude:search" content="給國小一年級孩子在家學英文的小工具。孩子用圖片和語音學單字，玩聽一聽、認一認小遊戲，答對得星星；家長專區有進度分析（學習時間、累積單字、本週與上週比較、單字掌握地圖）和可自訂的多週學習計畫，任務會自動打勾並帶動孩子的每日任務。介面明亮、大圖大按鈕，不識字也能自己玩，像兒童英語 App 或單字卡遊戲。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
@@ -40,7 +40,7 @@ main{max-width:1000px;margin:-64px auto 40px;padding:0 16px}
 .sw{border-radius:50%;border:3px solid var(--line)}
 .num{font:800 1em/1 "Baloo 2",sans-serif;color:var(--sky)}.num small{display:block;font-size:.22em;letter-spacing:2px;color:var(--coral)}
 </style>
-<header class="top"><div class="in"><h1 id="hi">英語小勇士</h1><div class="stats" id="stats"></div></div></header>
+<header class="top"><div class="in"><h1 id="hi">小樹屋</h1><div class="stats" id="stats"></div></div></header>
 
 <style>
 .mission{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--tint);border-radius:20px;padding:18px}
@@ -277,7 +277,7 @@ function finish(){
 }
 
 function vStats(){
-  document.getElementById('hi').textContent=D.name?`嗨，${D.name}！`:'英語小勇士';
+  document.getElementById('hi').textContent=D.name?`嗨，${D.name}！`:'小樹屋';
   const lv=level();
   document.getElementById('stats').innerHTML=`<span>⭐ ${totalStars()}</span><span>🔥 連續 ${streak()} 天</span><span>${esc(lv.name)}</span>`;
 }
